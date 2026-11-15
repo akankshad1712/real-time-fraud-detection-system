@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=230&text=SENTINEL&fontSize=76&fontColor=F8FAFC&fontAlignY=40&desc=REAL-TIME%20FRAUD%20DETECTION%20PLATFORM&descSize=17&descAlignY=65&color=0:080D1C,50:172554,100:4338CA" width="100%" alt="SENTINEL — Real-Time Fraud Detection Platform" />
 
