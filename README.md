@@ -30,8 +30,7 @@ An engineering project exploring event streaming, explainable detection rules, a
 
 ---
 
-> [!IMPORTANT]
-> SENTINEL is an educational portfolio project using synthetic transaction data and illustrative rules. It is not a production fraud prevention service. An alert indicates a rule match, not confirmed fraud.
+
 
 ## ◈ Overview
 
